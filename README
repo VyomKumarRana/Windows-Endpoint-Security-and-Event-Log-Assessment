@@ -1,0 +1,64 @@
+Project Overview & Purpose
+Scenario: A small organisation wants to review a Windows workstation baseline and determine whether
+important security events are available for investigating suspicious activity.
+Purpose: To carry out a safe, read-only, defensive review of the endpoint security baseline and the supplied
+Windows event-log sample, identify weaknesses, support each finding with evidence, and give practical
+hardening advice. 
+
+All work on the supplied files is labelled analysis of supplied synthetic dataset.
+
+Project Objectives
+1. Review the endpoint baseline (firewall, antivirus, updates, local administrators, audit retention) against
+recommended states.
+2. Review local users and administrator membership against the least-privilege principle.
+3. Analyse the supplied event log and identify logon, account and policy events that help an analyst investigate
+suspicious activity.
+4. Record findings in the handbook format with evidence IDs, justified severity and specific fixes.
+5. Recommend endpoint hardening, least privilege, patching and centralised logging.
+
+Approved Targets & Data Sources
+This engagement is a local, file-based review. No network host, IP address, domain, website or cloud
+account is in scope.
+Category Approved Target / File Permitted Use & Boundary
+Supplied event-log
+sample
+windows
+events.csv
+_
+(host named in data: LAB-WIN-01)
+Read-only analysis of a working copy (analysis
+of supplied synthetic dataset). Original never
+edited.
+Supplied endpoint
+baseline
+endpoint
+_
+.
+5. Rules of Engagement
+Allowed activities Offline analysis of the supplied CSV files (filtering, counting, interpreting events). If a VM is
+approved: read-only review of OS and update status, Defender and firewall status, local
+users, Administrators group membership, audit policy and Event Viewer logs.
+Prohibited activities Changing any endpoint setting; disabling Defender, the firewall or logging; clearing logs;
+creating, changing or deleting accounts; installing software on the VM; any activity outside
+the approved scope.
+Tools Spreadsheet software, PowerShell Import-Csv / Get-FileHash on the CSVs. With an
+approved VM: Event Viewer, Windows Security and faculty-approved read-only PowerShell
+commands.
+Reference standards Microsoft Learn security auditing documentation, NIST SP 800-53 Rev. 5, NIST SP 800-92,
+CIS Microsoft Windows Benchmark.
+
+If something goes wrong
+Stop immediately if activity affects another system, causes instability or leaves scope, and
+inform the faculty member.
+
+Out-of-Scope Activities & Mandatory Safety Rules
+In line with Section 3 of the PBL Student Handbook, the following are prohibited:
+Testing, scanning or accessing any public IP address, live website, university production system,
+classmate's device or Wi-Fi network.
+Using real personal data or real passwords; only the supplied synthetic data and test accounts are used.
+Denial-of-service, stress testing, ransomware, persistence, data theft, social engineering or any destructive
+testing.
+Opening or analysing starter datasets assigned to other PBL groups.
+Fabricating or altering outputs, screenshots or evidence, inventing CVE identifiers, or uploading lab files to
+public websites.
+Presenting analysis of the supplied dataset as a live scan or live configuration review.
